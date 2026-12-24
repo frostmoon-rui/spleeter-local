@@ -1,6 +1,6 @@
 # Spleeter Local
 
-A Windows command-line workflow maintained by CacheTide for splitting a local audio file or a video's first audio track into vocals and accompaniment. It wraps Deezer's Spleeter 2-stem model and the SpleeterMsvcExe Windows runner.
+A Windows command-line workflow for splitting a local audio file or a video's first audio track into vocals and accompaniment. It wraps Deezer's Spleeter 2-stem model and the SpleeterMsvcExe Windows runner.
 
 ## Requirements
 
